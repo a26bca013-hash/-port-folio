@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preethika | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Preethika<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="themeToggle">☀</button></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="subtitle">HELLO, I'M</p>
+        <h1>Preethika</h1>
+        <h2>I'm a <span id="typing"></span></h2>
+
+        <p>
+            I am a college student passionate about technology,
+            creativity, web development and learning new skills.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <!-- Replace with your own photo -->
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
+             alt="Preethika Profile Photo">
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-container">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500"
+             alt="Profile photo">
+
+        <div>
+            <h3>I'm Preethika</h3>
+
+            <p>
+                I am a college student interested in web development,
+                artificial intelligence and technology. I enjoy
+                creating websites and exploring innovative ideas.
+            </p>
+
+            <h3>Career Objective</h3>
+
+            <p>
+                To develop my technical skills and build a successful
+                career in the IT industry by learning and working
+                on innovative projects.
+            </p>
+
+            <h3>My Interests</h3>
+            <p>Web Development | Designing | AI | Programming</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>HTML</span><span>90%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" data-width="90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>CSS</span><span>85%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" data-width="85%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>JavaScript</span><span>70%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" data-width="70%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>Python</span><span>65%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" data-width="65%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>Artificial Intelligence</span><span>60%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" data-width="60%"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education" class="section">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h3>College Education</h3>
+            <h4>Your College Name</h4>
+            <p>2024 - Present</p>
+            <p>Bachelor's Degree - Your Department</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Higher Secondary</h3>
+            <h4>Your School Name</h4>
+            <p>2022 - 2024</p>
+            <p>Higher Secondary Education</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Secondary Education</h3>
+            <h4>Your School Name</h4>
+            <p>2021 - 2022</p>
+            <p>Secondary School Education</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>AI Prompt Generator</h3>
+            <p>
+                A web application that helps students generate
+                effective AI prompts using different input fields.
+            </p>
+            <div class="tags">HTML | CSS | JavaScript</div>
+            <a href="#" class="project-link">View Project ↗</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                A responsive personal portfolio website to
+                showcase skills, education and achievements.
+            </p>
+            <div class="tags">HTML | CSS | JavaScript</div>
+            <a href="#" class="project-link">View Project ↗</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Task Planner</h3>
+            <p>
+                A simple task management application that helps
+                students organize their daily activities.
+            </p>
+            <div class="tags">HTML | CSS | JavaScript</div>
+            <a href="#" class="project-link">View Project ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CERTIFICATIONS SECTION -->
+<section id="certifications" class="section">
+    <h2 class="heading">Certifications & <span>Achievements</span></h2>
+
+    <div class="cert-container">
+        <div class="cert-card">
+            <h3>Web Development</h3>
+            <p>Web Development Fundamentals Certificate</p>
+        </div>
+
+        <div class="cert-card">
+            <h3>Python Programming</h3>
+            <p>Python Programming Certificate</p>
+        </div>
+
+        <div class="cert-card">
+            <h3>Artificial Intelligence</h3>
+            <p>AI and Prompt Engineering Certificate</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Let's Connect!</h3>
+            <p>Email: preethika@example.com</p>
+            <p>Phone: +91 00000 00000</p>
+            <p>Location: India</p>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/">LinkedIn</a>
+                <a href="https://github.com/">GitHub</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+            </div>
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name">
+            <small id="nameError"></small>
+
+            <input type="email" id="email" placeholder="Your Email">
+            <small id="emailError"></small>
+
+            <textarea id="message" rows="5"
+                placeholder="Your Message"></textarea>
+            <small id="messageError"></small>
+
+            <button type="submit" class="btn">Submit Message</button>
+
+            <p id="formNotice">
+                Demo form only. Messages are not sent by email.
+            </p>
+        </form>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© <span id="year"></span> Preethika. All Rights Reserved.</p>
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
